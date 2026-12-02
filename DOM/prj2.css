@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #ffffff;
+    background-color: #896b6b;
     color: black;
 }
 
@@ -15,7 +15,47 @@ nav {
     justify-content: center;
     align-items: center;
     gap: 12px;
-    background-color: rgb(253, 233, 205);
+    background-color: rgb(101, 99, 137);
     padding: 12px;
-    border-bottom: 2px solid #ffffff;
+    border-bottom: 2px solid #d59a9a;
+    border: 1px solid;
 }
+
+nav a {
+    color: black;
+    font-size: larger;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+.container h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+}
+
+.pp {
+    font-size: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+button {
+    font-size: 20px;
+    margin: 0 auto;
+    display:block
+}
+
+#weight-guide {
+    font-size: 20px;
+    padding-top: 40px;
+    padding-left: 360px;
+    padding: 20px;
+}
+
