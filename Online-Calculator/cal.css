@@ -55,3 +55,46 @@ h1 {
     font-weight: bold;
 }
 
+button{
+    height: 55px;
+    font-size: 25px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-color: #303b5c;
+    color: #c9dcf9;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #6586cd;
+    transform: scale(1.05);
+}
+
+button:nth-child(4) {
+    background-color: #ff9500;
+}
+
+button:nth-child(4):hover {
+    background-color: #ffb340;
+}
+
+#row5 button:last-child {
+    background-color: #16a36a;
+}
+
+#row5 button:last-child:hover {
+    background-color: #20c982;
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    #cal {
+        width: 100%;
+        max-width: 320px;
+    }
+}
